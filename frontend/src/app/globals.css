@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Dark mode default */
+:root {
+  --background: #ffffff;
+  --foreground: #ffffff;
+  --primary: #38bdf8; /* sky blue for navbar/header */
+  --secondary: #f1f5f9;
+  --accent: #245bd3ff;
+  --card: #ffffff;
+  --border: #e6edf3;
+  --muted: #6b7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Akira, sans-serif;
+}
